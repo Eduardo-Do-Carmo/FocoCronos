@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0E9F6E;
+  --bg: #F9FAFB;
+  --surface: #FFFFFF;
+  --text: #111827;
+  --muted: #6B7280;
+  --danger: #E02424;
+  --border: rgba(107, 114, 128, 0.22);
+}
+
+.dark {
+  --primary: #31C48D;
+  --bg: #111827;
+  --surface: #1F2937;
+  --text: #F9FAFB;
+  --muted: #9CA3AF;
+  --danger: #F87171;
+  --border: rgba(156, 163, 175, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--surface);
+}
+
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-app-primary focus:ring-offset-2 focus:ring-offset-app-bg;
+}
